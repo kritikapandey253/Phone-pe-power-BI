@@ -1,5 +1,7 @@
 # PhonePe Transactions Analytics Dashboard (Power BI)
 
+**[▶ Open the live dashboard](https://kritikapandey253.github.io/Phone-pe-power-BI/)**
+
 An end-to-end Power BI dashboard that analyses digital payment transactions (PhonePe-style UPI data) across users, services, time and payment outcomes — built to turn raw transaction logs into decision-ready insights.
 
 ---
